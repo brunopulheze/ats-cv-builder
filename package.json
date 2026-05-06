@@ -1,0 +1,14 @@
+{
+  "name": "ats-cv-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ATS-friendly PDF CV generator — edit template.md, run generate.js",
+  "scripts": {
+    "generate": "node generate.js",
+    "generate:watch": "node generate.js"
+  },
+  "dependencies": {
+    "marked": "^18.0.3",
+    "puppeteer": "^24.42.0"
+  }
+}
